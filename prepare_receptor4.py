@@ -1,9 +1,3 @@
-#!/usr/bin/env python
-#
-# 
-#
-# $Header: /opt/cvs/python/packages/share1.5/AutoDockTools/Utilities24/prepare_receptor4.py,v 1.13 2010/01/25 23:37:14 rhuey Exp $
-#
 import os 
 
 from MolKit import Read
